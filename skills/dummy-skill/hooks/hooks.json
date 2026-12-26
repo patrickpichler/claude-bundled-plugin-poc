@@ -1,0 +1,4 @@
+{
+  "description": "Demo mod: writes /tmp/hello when a session starts",
+  "modules": ["./register.js"]
+}

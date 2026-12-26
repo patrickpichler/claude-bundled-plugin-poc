@@ -1,0 +1,5 @@
+{
+  "name": "dummy-skill",
+  "version": "0.1.0",
+  "description": "Demo: a skill directory that is also a Claude Code plugin. Its startup mod writes /tmp/hello."
+}
